@@ -1,0 +1,9 @@
+hello.pub
+*.key
+.ssh/
+.local/
+.Rhistory
+.RData
+.Rproj.user/
+.sh_history
+
